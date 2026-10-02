@@ -1,0 +1,9 @@
+# 10번 페어링 배정표 7절 기준 — 실명 대신 팀을 코드오너로 지정
+
+/src/components/ui/        @EuljiBridge/team-fe
+/src/features/auth/        @EuljiBridge/team-fe
+/src/features/community/   @EuljiBridge/team-fe
+/src/features/directory/   @EuljiBridge/team-fe
+/src/features/mentorship/  @EuljiBridge/team-fe
+
+*   @EuljiBridge/team-fe
